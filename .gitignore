@@ -1,0 +1,10 @@
+# Rust build artifacts (extension wasm + language server)
+target/
+snapcode-ls/target/
+
+# Zed dev-extension build output
+*.wasm
+grammars/
+
+# Editor/OS noise
+.DS_Store
