@@ -6,5 +6,9 @@ snapcode-ls/target/
 *.wasm
 grammars/
 
+# Snapcode's own output when testing in this repo
+snapcode-*.png
+snapcode-*.svg
+
 # Editor/OS noise
 .DS_Store
