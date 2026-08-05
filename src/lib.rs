@@ -16,7 +16,7 @@ use zed_extension_api::settings::LspSettings;
 use zed_extension_api::{self as zed, LanguageServerId, Result};
 
 /// GitHub repository that hosts pre-built `snapcode-ls` release binaries.
-const GITHUB_REPO: &str = "mishalturkane/snapcode";
+const GITHUB_REPO: &str = "mishaldotrs/snapcode";
 const SERVER_BINARY: &str = "snapcode-ls";
 
 struct SnapcodeExtension {

@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2021"
 license = "MIT"
 description = "Language server that renders beautiful code screenshots — the engine behind the Snapcode Zed extension."
-repository = "https://github.com/mishalturkane/snapcode"
+repository = "https://github.com/mishaldotrs/snapcode"
 
 [dependencies]
 anyhow = "1"

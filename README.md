@@ -149,7 +149,7 @@ git tag v0.1.0 && git push --tags
 3. Fork [zed-industries/extensions](https://github.com/zed-industries/extensions), then:
 
    ```sh
-   git submodule add https://github.com/mishalturkane/snapcode.git extensions/snapcode
+   git submodule add https://github.com/mishaldotrs/snapcode.git extensions/snapcode
    ```
 
 4. Add to the top-level `extensions.toml`:
